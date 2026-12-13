@@ -22,3 +22,6 @@
 [submodule "RAG_finance_app"]
 	path = RAG_finance_app
 	url = https://github.com/Shahbazi-Amir/RAG_finance_app.git
+[submodule "UNI_GITHUB"]
+	path = UNI_GITHUB
+	url = https://github.com/Shahbazi-Amir/uni.git

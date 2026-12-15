@@ -28,6 +28,3 @@
 [submodule "local_rag"]
 	path = local_rag
 	url = https://github.com/Shahbazi-Amir/local_rag.git
-[submodule "AI-Masters"]
-	path = AI-Masters
-	url = https://github.com/Shahbazi-Amir/AI-Masters.git
